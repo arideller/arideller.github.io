@@ -101,12 +101,16 @@
 
   <main class="wrap">
     <section class="intro">
+      <svg class="intro-badge" viewBox="0 0 100 96" aria-hidden="true">
+        <g class="fills"><circle cx="50" cy="35" r="28" fill="#1c3c63"/><circle cx="35" cy="60" r="28" fill="#d8431a"/><circle cx="65" cy="60" r="28" fill="#e7a52b"/></g>
+        <g class="o"><circle cx="50" cy="35" r="28"/><circle cx="35" cy="60" r="28"/><circle cx="65" cy="60" r="28"/></g>
+      </svg>
       <img class="portrait" src="headshot.jpg" alt="Ari Deller"
            onerror="this.onerror=null;this.src='portrait-placeholder.svg';">
       <div class="intro-text">
         <h1>Ari Deller</h1>
         <p class="subtitle">PhD Candidate in Philosophy · University of Cambridge</p>
-        <p class="lead">I work in epistemology, ethics, and the philosophy of artificial intelligence, and on AI safety and governance.</p>
+        <p class="lead">I work in <span class="hl hl-epi">epistemology</span>, <span class="hl hl-eth">ethics</span>, and the <span class="hl hl-ai">philosophy of AI</span>, and on <span class="nowrap">AI safety</span> and governance.</p>
       </div>
     </section>
 
@@ -118,18 +122,6 @@
       <li>the proliferation of increasingly capable artificial intelligence.</li>
     </ol>
     <p>My doctoral thesis, <em>Epistemic Agency and Practical Pressures</em>, pursues this theme across the grounds of epistemic normativity, the morality of belief, and the epistemic stakes of living alongside persuasive AI.</p>
-
-    <section class="feature" aria-labelledby="home-ai-heading">
-      <p class="feature-kicker">Current focus</p>
-      <h2 id="home-ai-heading">AI safety &amp; governance</h2>
-      <p>Alongside my doctoral work, I hold fellowships in AI governance and safety, currently as an <a href="ai-safety.html">ERA:AI Governance Fellow</a> and a Fellow of the <a href="https://caish.org">Cambridge AI Safety Hub</a>. I work on AI persuasion and harmful manipulation:</p>
-      <ul>
-        <li>defining and assessing <em>harmful manipulation</em> for the EU AI Office and frontier-lab safety frameworks;</li>
-        <li>developing <strong>HumanRationalityBench</strong>, a benchmark tracking whether large language models degrade or improve human rationality, funded by a <a href="awards.html#grants">Cosmos Institute grant</a>.</li>
-      </ul>
-      <p>A paper, a policy memo, and a draft of the benchmark are <a href="ai-safety.html#current-projects">available on request</a>.</p>
-      <p class="more"><a href="ai-safety.html">More on this work &rarr;</a></p>
-    </section>
 
     <ul class="quicklinks">
       <li><a href="mailto:ad2328@cam.ac.uk">Email</a></li>
@@ -194,8 +186,13 @@
           <text class="lbl-light" x="96" y="243">Ethics</text>
           <text class="lbl-dark" x="246" y="243">AI</text>
         </g>
+        <g class="venn-badges" aria-hidden="true">
+          <g class="venn-badge" data-region="EA" transform="translate(228 146)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">3</text></g>
+          <g class="venn-badge" data-region="ET" transform="translate(112 146)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">3</text></g>
+          <g class="venn-badge" data-region="TA" transform="translate(170 250)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">1</text></g>
+        </g>
       </svg>
-      <p class="venn-caption"><strong>Fig. 1</strong> &mdash; Click a hatched overlap to reveal the work at that intersection.</p>
+      <p class="venn-caption"><strong>Fig. 1</strong> &mdash; <span class="venn-cta">Click a numbered overlap</span> to see the papers at that intersection.</p>
       </div>
       <div class="venn-detail" id="venn-detail" aria-live="polite" hidden></div>
     </section>
@@ -205,16 +202,34 @@
       <li>Epistemology — epistemic normativity, epistemic agency, and defeat</li>
       <li>The ethics of belief — doxastic wronging and the morality of belief</li>
       <li>Philosophy of artificial intelligence</li>
-      <li>AI safety and governance — AI persuasion, harmful manipulation, and human rationality</li>
+      <li><a href="ai-safety.html">AI safety and governance</a> — AI persuasion, harmful manipulation, and human rationality</li>
       <li>Connections to the philosophy of mind and the self — care, authenticity</li>
     </ul>
 
-    <h2>Recent work</h2>
-    <div class="paper">
-      <p class="paper-title">The Epistemic Costs of Super-Persuasive AI</p>
-      <p class="paper-meta"><em>Philosophy &amp; Technology</em> 39:2 (2026), art. 92.</p>
-      <p>Argues that AI which is highly persuasive but not reliably truthful imposes real epistemic costs — chief among them, a pervasive undercutting defeat of beliefs we form through argument. <a href="research.html">Read more &rarr;</a></p>
-    </div>
+    <section class="feature" aria-labelledby="recent-heading">
+      <p class="feature-kicker">Latest</p>
+      <h2 id="recent-heading">Recent work</h2>
+
+      <div class="paper">
+        <p class="paper-title">The Epistemic Costs of Super-Persuasive AI</p>
+        <p class="paper-meta"><em>Philosophy &amp; Technology</em> 39:2 (2026), art. 92.</p>
+        <p>Argues that AI which is highly persuasive but not reliably truthful imposes real epistemic costs — chief among them, a pervasive undercutting defeat of beliefs we form through argument. <a href="research.html#p-epistemic-costs">Read more &rarr;</a></p>
+      </div>
+
+      <div class="paper">
+        <p class="paper-title">How to Govern &lsquo;Harmful Manipulation&rsquo; in Frontier AI</p>
+        <p class="paper-meta"><span class="status">Under review</span></p>
+        <p>Argues that AI governance should look past the line between manipulation and rational persuasion, and instead assess &lsquo;systematic advocacy&rsquo;: whether a system can be reliably enlisted to argue for a chosen position, whatever the evidence. Developed alongside a policy memo advising the EU AI Office. <a href="research.html#p-harmful-manipulation">Read more &rarr;</a></p>
+      </div>
+
+      <div class="paper">
+        <p class="paper-title">HumanRationalityBench: Measuring How LLM-Usage Impacts Human Rationality</p>
+        <p class="paper-meta"><span class="status">Preprint</span> &nbsp;With Keaton Armentrout, Mia Baker, and Abhay Katoch</p>
+        <p>The design for a benchmark testing whether interacting with AI degrades or improves the rationality of human belief-formation. <a href="mailto:ad2328@cam.ac.uk?subject=Request%3A%20HumanRationalityBench%20preprint">Request the preprint &rarr;</a></p>
+      </div>
+
+      <p class="more"><a href="research.html">All research &rarr;</a></p>
+    </section>
   </main>
 
   <footer class="site-footer">
@@ -236,26 +251,37 @@
   (function () {
     var data = {
       EA: { title: "Epistemology ∩ AI", papers: [
-        { t: "The Epistemic Costs of Super-Persuasive AI", m: "Philosophy & Technology, 2026", href: "research.html#p-epistemic-costs" }
+        { t: "The Epistemic Costs of Super-Persuasive AI", m: "Philosophy & Technology, 2026", href: "research.html#p-epistemic-costs" },
+        { t: "How to Govern ‘Harmful Manipulation’ in Frontier AI", m: "Under review", href: "research.html#p-harmful-manipulation" },
+        { t: "HumanRationalityBench: Measuring How LLM-Usage Impacts Human Rationality", m: "Preprint · available on request", href: "research.html#p-hrb" }
       ] },
       ET: { title: "Epistemology ∩ Ethics", papers: [
         { t: "Blameworthy Belief: Moral Failure without Doxastic Wronging", m: "Under review", href: "research.html#p-blameworthy" },
-        { t: "Care as a Ground of Epistemic Normativity", m: "In progress", href: "research.html#p-care" },
+        { t: "Care as a Ground of Epistemic Normativity", m: "In preparation", href: "research.html#p-care" },
         { t: "Authenticity in Belief: or, Knowing What You Think", m: "In preparation", href: "research.html#p-authenticity" }
       ] },
       TA: { title: "Ethics ∩ AI", papers: [
-        { t: "A Critique of “Conceptual Extension Projects” in the Philosophy of AI", m: "In progress", href: "research.html#p-cep" }
+        { t: "Asking Whether Human Concepts Extend to AI: A Critique", m: "Under review", href: "research.html#p-cep" }
       ] }
     };
     var detail = document.getElementById("venn-detail");
     var lenses = Array.prototype.slice.call(document.querySelectorAll(".lens"));
+    var badges = Array.prototype.slice.call(document.querySelectorAll(".venn-badge"));
+    var wrap = detail.parentNode;
+    badges.forEach(function (b) {   /* badge numbers = papers in that overlap */
+      var d = data[b.getAttribute("data-region")];
+      if (d) { b.querySelector("text").textContent = d.papers.length; }
+    });
+    var cta = document.querySelector(".venn-cta");   /* say "Tap" on touchscreens */
+    if (cta && window.matchMedia && window.matchMedia("(hover: none)").matches) { cta.textContent = "Tap a numbered overlap"; }
     function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
     function show(region) {
       var d = data[region];
       if (!d) { return; }
       var multi = d.papers.length > 1;
       var html = '<h3 class="venn-detail-title">' + esc(d.title) + '</h3>';
-      html += '<p class="venn-detail-sub">' + (multi ? "Three papers — choose one to read:" : "Go to the paper:") + '</p>';
+      var countWords = { 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six" };
+      html += '<p class="venn-detail-sub">' + (multi ? (countWords[d.papers.length] || d.papers.length) + " papers — choose one to read:" : "Go to the paper:") + '</p>';
       d.papers.forEach(function (p) {
         html += '<a class="venn-paper" href="' + esc(p.href) + '">' +
                   '<span class="venn-paper-title">' + esc(p.t) + '</span>' +
@@ -265,6 +291,9 @@
       detail.innerHTML = html;
       detail.hidden = false;
       lenses.forEach(function (l) { l.classList.toggle("is-active", l.getAttribute("data-region") === region); });
+      badges.forEach(function (b) { b.classList.toggle("is-active", b.getAttribute("data-region") === region); });
+      wrap.classList.add("is-touched");   /* stop the pulsing once someone has clicked */
+      if (detail.scrollIntoView) { detail.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
     }
     lenses.forEach(function (l) {
       l.addEventListener("click", function () { show(l.getAttribute("data-region")); });

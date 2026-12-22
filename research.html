@@ -78,19 +78,7 @@
 
   <main class="wrap">
     <h1>Research</h1>
-    <p class="lead">My work sits at the intersections of epistemology, ethics, and the philosophy of artificial intelligence, and extends into AI safety and governance.</p>
-
-    <section class="feature" id="ai-safety" aria-labelledby="ai-safety-heading">
-      <p class="feature-kicker">Current focus</p>
-      <h2 id="ai-safety-heading">AI safety &amp; governance</h2>
-      <p>As an <a href="awards.html#ai-fellowships"><strong>ERA:AI Governance Fellow</strong></a> (Cambridge, 2026), I work on AI persuasion and harmful manipulation: how increasingly capable systems can undermine rational belief-formation, and what labs and governing institutions can do about it. I am currently working on:</p>
-      <ul>
-        <li>a working definition and risk-tier assessment of <em>harmful manipulation</em> for the EU AI Office and frontier-lab safety frameworks;</li>
-        <li><strong>HumanRationalityBench</strong>, a benchmark tracking whether large language models degrade or improve human rationality, supported by a <a href="awards.html#grants">Cosmos Institute grant</a>.</li>
-      </ul>
-      <p>A paper, a policy memo, and a draft of the benchmark are <a href="ai-safety.html#current-projects">available on request</a>.</p>
-      <p class="more"><a href="ai-safety.html">More on my AI safety work &rarr;</a></p>
-    </section>
+    <p class="lead">My work sits at the intersections of epistemology, ethics, and the philosophy of artificial intelligence, and extends into <a href="ai-safety.html">AI safety and governance</a>.</p>
 
     <section class="venn-wrap" aria-label="Interactive map of research areas">
       <div class="venn-plate">
@@ -149,8 +137,13 @@
           <text class="lbl-light" x="96" y="243">Ethics</text>
           <text class="lbl-dark" x="246" y="243">AI</text>
         </g>
+        <g class="venn-badges" aria-hidden="true">
+          <g class="venn-badge" data-region="EA" transform="translate(228 146)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">3</text></g>
+          <g class="venn-badge" data-region="ET" transform="translate(112 146)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">3</text></g>
+          <g class="venn-badge" data-region="TA" transform="translate(170 250)"><circle class="ping" r="12"/><circle class="dot" r="12"/><text y="4.6">1</text></g>
+        </g>
       </svg>
-      <p class="venn-caption"><strong>Fig. 1</strong> &mdash; Click a hatched overlap to reveal the work at that intersection.</p>
+      <p class="venn-caption"><strong>Fig. 1</strong> &mdash; <span class="venn-cta">Click a numbered overlap</span> to see the papers at that intersection.</p>
       </div>
       <div class="venn-detail" id="venn-detail" aria-live="polite" hidden></div>
     </section>
@@ -167,23 +160,43 @@
       </p>
     </div>
 
+    <h2>Under review</h2>
+
+    <div class="paper" id="p-harmful-manipulation">
+      <p class="paper-title">How to Govern &lsquo;Harmful Manipulation&rsquo; in Frontier AI</p>
+      <p class="paper-meta"><span class="status">Under review</span></p>
+      <p class="abstract">The EU&rsquo;s General-Purpose AI Code of Practice identifies &lsquo;Harmful Manipulation&rsquo; as a category of systemic risk, yet important questions about its assessment remain unanswered. Company frameworks offer limited guidance, while a prominent approach in the literature draws a regulatory line between manipulation and rational persuasion. The attraction of this distinction is clear: influence through facts and argumentation appears to preserve autonomy in ways that manipulation does not. I argue, however, that the distinction is intractable in governance and fails to track real risk worth caring about. Beyond the difficulties of drawing the distinction in practice, rational persuasion can carry many of the same process harms as manipulation, and potentially greater outcome harms. In response to the worries which I point out for existing accounts of Harmful Manipulation, I offer an alternative. A more useful starting point, I argue, is whether an operator can reliably enlist a system to influence an audience effectively in favour of a chosen position, irrespective of the evidential support for that position. When this capacity extends across a substantial range of positions, I call it &lsquo;systematic advocacy&rsquo;. I propose that this capacity should trigger further assessment, with seven factors then determining the seriousness of the associated risks. This allows scrutiny to track whether a system can be enlisted to influence in favour of an operator&rsquo;s interests, whatever they might be. I argue that this results in a proposal which better tracks real risk worth caring about, while offering a more tractable basis for its assessment.</p>
+    </div>
+
+    <div class="paper" id="p-cep">
+      <p class="paper-title">Asking Whether Human Concepts Extend to AI: A Critique</p>
+      <p class="paper-meta"><span class="status">Under review</span></p>
+      <p class="abstract">A growing body of work in the philosophy of AI takes a valued human notion — creativity, trustworthiness, testimony, friendship — and asks whether it can be extended to artificial intelligence. I call these &ldquo;Conceptual Extension Projects&rdquo; (CEPs) and subject them to critique. I argue that such questions are deficient in both motivation and tractability, because they neglect the functions our concepts and practices play for creatures like us. In their place I propose a functional approach: rather than asking whether AIs satisfy our concepts, we should ask how AIs might serve the needs to which those concepts and practices respond.</p>
+    </div>
+
     <div class="paper" id="p-blameworthy">
       <p class="paper-title">Blameworthy Belief: Moral Failure without Doxastic Wronging</p>
       <p class="paper-meta"><span class="status">Under review</span></p>
       <p class="abstract">This paper argues that cases of doxastic &ldquo;wronging&rdquo; have been misdiagnosed. I offer an alternative category of moral failure — moral blameworthiness — with which to diagnose such cases. Understanding them in terms of blameworthiness resolves several standing problems in the literature on doxastic wronging, and offers the epistemic purist a straightforward way of accounting for moral failure in belief.</p>
     </div>
 
-    <h2>Work in progress</h2>
+    <h2>Preprints</h2>
 
-    <div class="paper" id="p-cep">
-      <p class="paper-title">A Critique of &ldquo;Conceptual Extension Projects&rdquo; in the Philosophy of AI</p>
-      <p class="paper-meta"><span class="status">In progress</span></p>
-      <p class="abstract">A growing body of work in the philosophy of AI takes a valued human notion — creativity, trustworthiness, testimony, friendship — and asks whether it can be extended to artificial intelligence. I call these &ldquo;Conceptual Extension Projects&rdquo; (CEPs) and subject them to critique. I argue that such questions are deficient in both motivation and tractability, because they neglect the functions our concepts and practices play for creatures like us. In their place I propose a functional approach: rather than asking whether AIs satisfy our concepts, we should ask how AIs might serve the needs to which those concepts and practices respond.</p>
+    <div class="paper" id="p-hrb">
+      <p class="paper-title">HumanRationalityBench: Measuring How LLM-Usage Impacts Human Rationality</p>
+      <p class="paper-meta"><span class="status">Preprint</span> &nbsp;With Keaton Armentrout, Mia Baker, and Abhay Katoch</p>
+      <p class="abstract">While AI capability growth on cognitive tasks has grown increasingly striking, there has been sustained concern about what effect AI-usage might have on <em>human</em> cognitive skills. Here, we produce the design for a benchmark which tests whether interacting with AI degrades or improves the rationality of human belief-formation. This is in contrast to work which has tested rationality only as it pertains to AI cognition.</p>
+      <p class="paper-links">
+        <a href="mailto:ad2328@cam.ac.uk?subject=Request%3A%20HumanRationalityBench%20preprint">Request the preprint</a>
+        <a href="ai-safety.html#current-projects">About the project</a>
+      </p>
     </div>
+
+    <h2>In preparation</h2>
 
     <div class="paper" id="p-care">
       <p class="paper-title">Care as a Ground of Epistemic Normativity</p>
-      <p class="paper-meta"><span class="status">In progress</span></p>
+      <p class="paper-meta"><span class="status">In preparation</span></p>
       <p class="abstract">What grounds epistemic normativity — the norms constituting epistemic rationality? This paper develops a suggestion that has received little sustained attention: that a ground of epistemic normativity lies in our cares. The view comprises two claims. First, being disposed to inquire about <em>x</em> is part of what it is to care about <em>x</em>, where inquiry involves striving for epistemic rationality. Second, we hold one another criticisable for what we care about. Together these claims explain both what we ought to be epistemically rational about and why.</p>
     </div>
 
@@ -202,7 +215,7 @@
 
     <h2>Selected talks</h2>
     <ul>
-      <li>&ldquo;Can AIs be <em>X</em>?&rdquo;: A Critique of AI Scholarship — Yale Teleology Conference, Yale University (May 2026); Normative Theory &amp; AI Group, Cambridge (March 2026)</li>
+      <li>&ldquo;Can AIs be <em>X</em>?&rdquo;: A Critique of AI Scholarship — Serious Metaphysics Group, Cambridge (October 2026); Yale Teleology Conference, Yale University (May 2026); Normative Theory &amp; AI Group, Cambridge (March 2026)</li>
       <li>AI Trust and Testimony — Postgraduate Seminar, Cambridge (November 2025)</li>
       <li>An Attitudes-First Account of Doxastic Wronging — Graduate Conference in Political Theory, LSE (May 2025); MATTI, MIT (April 2025)</li>
       <li>A Care-Based Grounding of Epistemic Normativity — Postgraduate Seminar, Cambridge (April 2025)</li>
@@ -228,26 +241,37 @@
   (function () {
     var data = {
       EA: { title: "Epistemology ∩ AI", papers: [
-        { t: "The Epistemic Costs of Super-Persuasive AI", m: "Philosophy & Technology, 2026", href: "#p-epistemic-costs" }
+        { t: "The Epistemic Costs of Super-Persuasive AI", m: "Philosophy & Technology, 2026", href: "#p-epistemic-costs" },
+        { t: "How to Govern ‘Harmful Manipulation’ in Frontier AI", m: "Under review", href: "#p-harmful-manipulation" },
+        { t: "HumanRationalityBench: Measuring How LLM-Usage Impacts Human Rationality", m: "Preprint · available on request", href: "#p-hrb" }
       ] },
       ET: { title: "Epistemology ∩ Ethics", papers: [
         { t: "Blameworthy Belief: Moral Failure without Doxastic Wronging", m: "Under review", href: "#p-blameworthy" },
-        { t: "Care as a Ground of Epistemic Normativity", m: "In progress", href: "#p-care" },
+        { t: "Care as a Ground of Epistemic Normativity", m: "In preparation", href: "#p-care" },
         { t: "Authenticity in Belief: or, Knowing What You Think", m: "In preparation", href: "#p-authenticity" }
       ] },
       TA: { title: "Ethics ∩ AI", papers: [
-        { t: "A Critique of “Conceptual Extension Projects” in the Philosophy of AI", m: "In progress", href: "#p-cep" }
+        { t: "Asking Whether Human Concepts Extend to AI: A Critique", m: "Under review", href: "#p-cep" }
       ] }
     };
     var detail = document.getElementById("venn-detail");
     var lenses = Array.prototype.slice.call(document.querySelectorAll(".lens"));
+    var badges = Array.prototype.slice.call(document.querySelectorAll(".venn-badge"));
+    var wrap = detail.parentNode;
+    badges.forEach(function (b) {   /* badge numbers = papers in that overlap */
+      var d = data[b.getAttribute("data-region")];
+      if (d) { b.querySelector("text").textContent = d.papers.length; }
+    });
+    var cta = document.querySelector(".venn-cta");   /* say "Tap" on touchscreens */
+    if (cta && window.matchMedia && window.matchMedia("(hover: none)").matches) { cta.textContent = "Tap a numbered overlap"; }
     function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
     function show(region) {
       var d = data[region];
       if (!d) { return; }
       var multi = d.papers.length > 1;
       var html = '<h3 class="venn-detail-title">' + esc(d.title) + '</h3>';
-      html += '<p class="venn-detail-sub">' + (multi ? "Three papers — choose one to read:" : "Go to the paper:") + '</p>';
+      var countWords = { 2: "Two", 3: "Three", 4: "Four", 5: "Five", 6: "Six" };
+      html += '<p class="venn-detail-sub">' + (multi ? (countWords[d.papers.length] || d.papers.length) + " papers — choose one to read:" : "Go to the paper:") + '</p>';
       d.papers.forEach(function (p) {
         html += '<a class="venn-paper" href="' + esc(p.href) + '">' +
                   '<span class="venn-paper-title">' + esc(p.t) + '</span>' +
@@ -257,6 +281,9 @@
       detail.innerHTML = html;
       detail.hidden = false;
       lenses.forEach(function (l) { l.classList.toggle("is-active", l.getAttribute("data-region") === region); });
+      badges.forEach(function (b) { b.classList.toggle("is-active", b.getAttribute("data-region") === region); });
+      wrap.classList.add("is-touched");   /* stop the pulsing once someone has clicked */
+      if (detail.scrollIntoView) { detail.scrollIntoView({ behavior: "smooth", block: "nearest" }); }
     }
     lenses.forEach(function (l) {
       l.addEventListener("click", function () { show(l.getAttribute("data-region")); });
